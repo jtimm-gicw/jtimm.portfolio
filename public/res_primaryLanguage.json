@@ -11,6 +11,48 @@
   },
   "projects": [
     {
+      "title": "GeoSpin — Interactive Travel Explorer",
+      "startDate": "2026",
+      "description": "A full-stack travel discovery platform featuring an interactive 3D globe, destination maps, weather forecasts, attractions, and saved destinations.",
+      "images": [
+        "images/portfolio/geo-spin-img.png"
+      ],
+      "url": "https://github.com/TheGuildOfCoders/geo-spin",
+      "technologies": [
+        {
+          "name": "React",
+          "class": "devicon-react-original"
+        },
+        {
+          "name": "Three.js",
+          "class": "devicon-threejs-original"
+        },
+        {
+          "name": "Leaflet",
+          "class": "devicon-leaflet-plain"
+        },
+        {
+          "name": "Node.js",
+          "class": "devicon-nodejs-plain"
+        },
+        {
+          "name": "Express",
+          "class": "devicon-express-original"
+        },
+        {
+          "name": "Vite",
+          "class": "devicon-vitejs-plain"
+        }
+      ],
+      "category": "Full-stack web",
+      "highlights": [
+        "Interactive Three.js globe and Leaflet maps with geographic search",
+        "Express API with server-side geocoding, Open-Meteo forecasts, caching and validation",
+        "React Context favorites, browser persistence, lazy-loaded routes and automated tests"
+      ],
+      "backendUrl": "https://github.com/TheGuildOfCoders/geo-spin-server"
+    },
+    {
       "title": "Full-Stack Task Manager",
       "startDate": "2026",
       "description": "A task-management application exploring reusable React interfaces, shared state, account-aware workflows, and API-connected features.",
@@ -200,31 +242,6 @@
         {
           "class": "devicon-bootstrap-plain",
           "name": "Bootstrap"
-        },
-        {
-          "class": "devicon-css3-plain",
-          "name": "CSS 3"
-        },
-        {
-          "class": "devicon-javascript-plain",
-          "name": "JavaScript"
-        }
-      ],
-      "category": "Other",
-      "highlights": []
-    },
-    {
-      "title": "GeoSpin",
-      "startDate": "2025",
-      "description": "This web application demonstrates all my skills learn thus far.  I uses several APIs and a vabriant design suitable for all types of users.  It is a all-in-one travel helper. Whether it is the weather you're looking for or maybe a famous place to visit in a unique location, it can be found here. ",
-      "images": [
-        "images/portfolio/geo-spin-img.png"
-      ],
-      "url": "https://github.com/jtimm-gicw/geo-spin",
-      "technologies": [
-        {
-          "class": "devicon-html5-plain",
-          "name": "HTML 5"
         },
         {
           "class": "devicon-css3-plain",
