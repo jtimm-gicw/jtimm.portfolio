@@ -1,7 +1,7 @@
 {
   "basic_info": {
-    "description_header": "Hello there!",
-    "description": "I build approachable, responsive applications with React, JavaScript, Node.js, and React Native. My work combines practical engineering, thoughtful user experiences, and a background in technical education.",
+    "description_header": "I build software. I teach people how to build it.",
+    "description": "I'm Jason Timm, a JavaScript developer and Software Development Instructor at Goodwill Industries of the Columbia Willamette. I bring together hands-on software development and technical education, helping aspiring developers turn unfamiliar concepts into working applications while building practical projects of my own.\n\nMy teaching and development work spans modern JavaScript, React, React Native, Node.js, Express, PostgreSQL, REST APIs, and Git. I guide learners through debugging, application architecture, collaborative development, and the process of turning an idea into a finished product. My portfolio reflects that same approach, from interactive travel tools and mobile ordering apps to full-stack task management systems.\n\nBefore entering software development, I worked in international education and academic leadership. Those experiences shaped how I communicate, mentor others, collaborate across backgrounds, and approach problems with curiosity and patience. I bring those strengths to engineering teams, where clear communication and maintainable code matter as much as the technology itself.\n\nI'm interested in opportunities where I can contribute as a developer, solve meaningful problems, and continue growing alongside a collaborative team. I value accessible interfaces, thoughtful design, and software that makes people's everyday lives easier.",
     "section_name": {
       "about": "About me",
       "projects": "Projects",
