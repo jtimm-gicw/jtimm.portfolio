@@ -33,6 +33,7 @@ export default function Projects({ resumeProjects = [], resumeBasicInfo }) {
                 <p>{project.description}</p>
                 {project.highlights?.length > 0 && <ul className="project-highlights">{project.highlights.map(item => <li key={item}>{item}</li>)}</ul>}
                 <div className="project-tech">{(project.technologies || []).map(tech => <span key={tech.name}>{tech.name}</span>)}</div>
+                {project.backendUrl && <a className="project-link" href={project.backendUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} backend on GitHub (opens in new tab)`}>View backend on GitHub <span aria-hidden="true">↗</span></a>}
                 {project.url && <a className="project-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title} on GitHub (opens in new tab)`}>View project on GitHub <span aria-hidden="true">↗</span></a>}
               </div>
             </article>
