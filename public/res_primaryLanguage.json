@@ -53,6 +53,40 @@
       "backendUrl": "https://github.com/TheGuildOfCoders/geo-spin-server"
     },
     {
+      "title": "Recipe Switch — Interactive Digital Cookbook",
+      "startDate": "2025 · Refreshed 2026",
+      "description": "Originally built as a collaborative early web development project by Two-Amigos, Recipe Switch is now a responsive digital cookbook with classic recipes and creative alternatives, interactive recipe details, and a personal collection of saved dishes.",
+      "images": [
+        "images/portfolio/switch-recipe-1.png",
+        "images/portfolio/switch-recipe-2.png"
+      ],
+      "url": "https://github.com/TheGuildOfCoders/two-amigos-recipes",
+      "technologies": [
+        {
+          "class": "devicon-html5-plain",
+          "name": "HTML5"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "DOM & localStorage"
+        }
+      ],
+      "category": "Other",
+      "highlights": [
+        "Dynamic recipe cards, instant collection switching, and ingredient search with category filters",
+        "Interactive ingredient checklists, keyboard-accessible recipe dialogs, and printable recipes",
+        "Persistent favorites using localStorage, responsive layouts, and reusable JavaScript recipe data"
+      ]
+    },
+    {
       "title": "Full-Stack Task Manager",
       "startDate": "2026",
       "description": "A task-management application exploring reusable React interfaces, shared state, account-aware workflows, and API-connected features.",
@@ -212,32 +246,6 @@
         "images/portfolio/horned-beast2.png"
       ],
       "url": "https://github.com/jtimm-gicw/horny",
-      "technologies": [
-        {
-          "class": "devicon-bootstrap-plain",
-          "name": "Bootstrap"
-        },
-        {
-          "class": "devicon-css3-plain",
-          "name": "CSS 3"
-        },
-        {
-          "class": "devicon-javascript-plain",
-          "name": "JavaScript"
-        }
-      ],
-      "category": "Other",
-      "highlights": []
-    },
-    {
-      "title": "Recipe Switch",
-      "startDate": "2024",
-      "description": "The project was a team effort.  We create a website that gives recipes for different dishes and with a switch you can get the alternative versions with a different visual theme.",
-      "images": [
-        "images/portfolio/switch-recipe-1.png",
-        "images/portfolio/switch-recipe-2.png"
-      ],
-      "url": "https://qilin-qallery-of-horns.netlify.app/",
       "technologies": [
         {
           "class": "devicon-bootstrap-plain",
