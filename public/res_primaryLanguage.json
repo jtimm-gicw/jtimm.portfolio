@@ -1,163 +1,275 @@
 {
-    "basic_info": {
-      "description_header": "Hello there!",
-      "description": "👋The name's Jason and I'm a software developer and education professional.  I love using my tech skills and savy to create dynamic and engaging webpages and web applications.",
-      "section_name": {
-        "about": "About me",
-        "projects": "Projects",
-        "skills": "Skills",
-        "experience": "Experience"
-      }
+  "basic_info": {
+    "description_header": "Hello there!",
+    "description": "I build approachable, responsive applications with React, JavaScript, Node.js, and React Native. My work combines practical engineering, thoughtful user experiences, and a background in technical education.",
+    "section_name": {
+      "about": "About me",
+      "projects": "Projects",
+      "skills": "Skills",
+      "experience": "Experience"
+    }
+  },
+  "projects": [
+    {
+      "title": "Full-Stack Task Manager",
+      "startDate": "2026",
+      "description": "A task-management application exploring reusable React interfaces, shared state, account-aware workflows, and API-connected features.",
+      "highlights": [
+        "Reusable components and state management",
+        "Task creation, organization, and interactive UI",
+        "Frontend/backend application structure"
+      ],
+      "url": "https://github.com/jtimm-gicw/todo-app/tree/complete-todo-labs",
+      "category": "Full-stack web",
+      "technologies": [
+        {
+          "name": "React",
+          "class": "devicon-react-original"
+        },
+        {
+          "name": "JavaScript",
+          "class": "devicon-javascript-plain"
+        },
+        {
+          "name": "Node.js",
+          "class": "devicon-nodejs-plain"
+        }
+      ]
     },
-    "projects": [
-      {
-        "title": "Halloween Countdown",
-        "startDate": "2023",
-        "description": "This was an indiviula project. The Halloween Countdown website is meant to show my skills in HTML and CSS.  It contains several unique pages with a countdown clock at the bottom until the next Halloween.",
-        "images": [
-          "images/portfolio/halloween-scr.st.png"
-        ],
-        "url": "https://github.com/jtimm-gicw/halloween",
-        "technologies": [
-          {
-            "class": "devicon-html5-plain",
-            "name": "HTML 5"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "Salmon Cookie",
-        "startDate": "2023",
-        "description": "The webpage is Javascript heavy.  Salmon Cookies contain appended tables and text based on user imput.  This project is meant to illustrate my capabilites in javascript and outputing user data entered into a form.",
-        "images": [
-          "images/portfolio/salmon.cookie.png"
-        ],
-        "url": "https://github.com/jtimm-gicw/salmon.cookies",
-        "technologies": [
-          {
-            "class": "devicon-html5-plain",
-            "name": "HTML 5"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "React app: Gallery of Horns",
-        "startDate": "2024",
-        "description": "One of the first react app I was working during my time in Code Fellows 301. I've learned a lot!",
-        "images": [
-          "images/portfolio/horned-beast.png",
-          "images/portfolio/horned-beast2.png"
-        ],
-        "url": "https://grand-kitsune-46a90e.netlify.app/",
-        "technologies": [
-          {
-            "class": "devicon-bootstrap-plain",
-            "name": "Bootstrap"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "Recipe Switch",
-        "startDate": "2024",
-        "description": "The project was a team effort.  We create a website that gives recipes for different dishes and with a switch you can get the alternative versions with a different visual theme.",
-        "images": [
-          "images/portfolio/switch-recipe-1.png",
-          "images/portfolio/switch-recipe-2.png"
-        ],
-        "url": "https://qilin-qallery-of-horns.netlify.app/",
-        "technologies": [
-          {
-            "class": "devicon-bootstrap-plain",
-            "name": "Bootstrap"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "GeoSpin",
-        "startDate": "2025",
-        "description": "This web application demonstrates all my skills learn thus far.  I uses several APIs and a vabriant design suitable for all types of users.  It is a all-in-one travel helper. Whether it is the weather you're looking for or maybe a famous place to visit in a unique location, it can be found here. ",
-        "images": [
-          "images/portfolio/geo-spin-img.png"
-        ],
-        "url": "https://github.com/jtimm-gicw/geo-spin",
-        "technologies": [
-          {
-            "class": "devicon-html5-plain",
-            "name": "HTML 5"
-          },
-          {
-            "class": "devicon-css3-plain",
-            "name": "CSS 3"
-          },
-          {
-            "class": "devicon-javascript-plain",
-            "name": "JavaScript"
-          }
-        ]
-      }
-    ],
-    
-    "experience": [
-      {
-        "company": "Code Fellows",
-        "title": "Front-End Developer student",
-        "years": "9.2023 - present",
-        "mainTech": [
-          "placeholder"
-        ],
-        "technologies": [
-          "HTML",
-          "JavaScript",
-          "Bootstrap",
-          "CSS"
-        ]
-      },
-      {
-        "company": "company X",
-        "title": "Intern",
-        "years": "9.2023",
-        "mainTech": [
-          "placeholder"
-        ],
-        "technologies": [
-          "RxJS",
-          "Django",
-          "PHP",
-          "JavaScript",
-          "DHTMLX Gantt"
-        ]
-      }
-    ]
-  }
+    {
+      "title": "Dream Trip Planner",
+      "startDate": "2026",
+      "description": "A travel-planning React application designed to organize trip ideas with reusable components, readable layouts, and a maintainable styling system.",
+      "highlights": [
+        "React function components and props",
+        "Dynamic rendering of collections",
+        "Vite tooling and SCSS styling"
+      ],
+      "url": "https://github.com/jtimm-gicw/dream-trip-planner",
+      "category": "React web app",
+      "technologies": [
+        {
+          "name": "React",
+          "class": "devicon-react-original"
+        },
+        {
+          "name": "SCSS",
+          "class": "devicon-sass-original"
+        },
+        {
+          "name": "Vite",
+          "class": "devicon-vitejs-plain"
+        }
+      ]
+    },
+    {
+      "title": "Order Up! Pizzeria",
+      "startDate": "2026",
+      "description": "An event-driven Node.js learning application that models a pizza order from placement through delivery, showing how independent modules communicate.",
+      "highlights": [
+        "Node.js EventEmitter and shared event bus",
+        "Modular customer, kitchen, and driver workflows",
+        "Jest testing and asynchronous order updates"
+      ],
+      "url": "https://github.com/jtimm-gicw/order-up-pizzeria",
+      "category": "Backend & architecture",
+      "technologies": [
+        {
+          "name": "Node.js",
+          "class": "devicon-nodejs-plain"
+        },
+        {
+          "name": "JavaScript",
+          "class": "devicon-javascript-plain"
+        }
+      ]
+    },
+    {
+      "title": "TukTuk My Noodles",
+      "startDate": "2026",
+      "description": "A mobile Thai-food ordering experience with menu browsing, cart management, profile settings, and a polished light/dark interface.",
+      "highlights": [
+        "React Native and Expo mobile navigation",
+        "Cart and profile state via React Context",
+        "Accessible themes and reusable UI components"
+      ],
+      "url": "https://github.com/jtimm-gicw/noodleShop",
+      "category": "Mobile application",
+      "technologies": [
+        {
+          "name": "React Native",
+          "class": "devicon-react-original"
+        },
+        {
+          "name": "Expo",
+          "class": "devicon-react-original"
+        },
+        {
+          "name": "JavaScript",
+          "class": "devicon-javascript-plain"
+        }
+      ]
+    },
+    {
+      "title": "Pat’s Salmon Cookies",
+      "startDate": "2023",
+      "description": "A small-business sales simulator and storefront website that calculates cookie demand for multiple locations and presents hourly projections.",
+      "highlights": [
+        "JavaScript constructors and prototype methods",
+        "Dynamic sales tables and daily totals",
+        "Forms for adding new store locations"
+      ],
+      "url": "https://github.com/jtimm-gicw/salmon.cookies",
+      "category": "Business web app",
+      "technologies": [
+        {
+          "name": "HTML",
+          "class": "devicon-html5-plain"
+        },
+        {
+          "name": "CSS",
+          "class": "devicon-css3-plain"
+        },
+        {
+          "name": "JavaScript",
+          "class": "devicon-javascript-plain"
+        }
+      ]
+    },
+    {
+      "title": "Halloween Countdown",
+      "startDate": "2023",
+      "description": "This was an indiviula project. The Halloween Countdown website is meant to show my skills in HTML and CSS.  It contains several unique pages with a countdown clock at the bottom until the next Halloween.",
+      "images": [
+        "images/portfolio/halloween-scr.st.png"
+      ],
+      "url": "https://github.com/jtimm-gicw/halloween",
+      "technologies": [
+        {
+          "class": "devicon-html5-plain",
+          "name": "HTML 5"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS 3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        }
+      ],
+      "category": "Other",
+      "highlights": []
+    },
+    {
+      "title": "React app: Gallery of Horns",
+      "startDate": "2024",
+      "description": "One of the first react app I was working during my time in Code Fellows 301. I've learned a lot!",
+      "images": [
+        "images/portfolio/horned-beast.png",
+        "images/portfolio/horned-beast2.png"
+      ],
+      "url": "https://grand-kitsune-46a90e.netlify.app/",
+      "technologies": [
+        {
+          "class": "devicon-bootstrap-plain",
+          "name": "Bootstrap"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS 3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        }
+      ],
+      "category": "Other",
+      "highlights": []
+    },
+    {
+      "title": "Recipe Switch",
+      "startDate": "2024",
+      "description": "The project was a team effort.  We create a website that gives recipes for different dishes and with a switch you can get the alternative versions with a different visual theme.",
+      "images": [
+        "images/portfolio/switch-recipe-1.png",
+        "images/portfolio/switch-recipe-2.png"
+      ],
+      "url": "https://qilin-qallery-of-horns.netlify.app/",
+      "technologies": [
+        {
+          "class": "devicon-bootstrap-plain",
+          "name": "Bootstrap"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS 3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        }
+      ],
+      "category": "Other",
+      "highlights": []
+    },
+    {
+      "title": "GeoSpin",
+      "startDate": "2025",
+      "description": "This web application demonstrates all my skills learn thus far.  I uses several APIs and a vabriant design suitable for all types of users.  It is a all-in-one travel helper. Whether it is the weather you're looking for or maybe a famous place to visit in a unique location, it can be found here. ",
+      "images": [
+        "images/portfolio/geo-spin-img.png"
+      ],
+      "url": "https://github.com/jtimm-gicw/geo-spin",
+      "technologies": [
+        {
+          "class": "devicon-html5-plain",
+          "name": "HTML 5"
+        },
+        {
+          "class": "devicon-css3-plain",
+          "name": "CSS 3"
+        },
+        {
+          "class": "devicon-javascript-plain",
+          "name": "JavaScript"
+        }
+      ],
+      "category": "Other",
+      "highlights": []
+    }
+  ],
+  "experience": [
+    {
+      "company": "Goodwill Industries of the Columbia Willamette",
+      "title": "Software Development Instructor",
+      "years": "2026",
+      "mainTech": [
+        "Full-stack JavaScript"
+      ],
+      "technologies": [
+        "React",
+        "React Native",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Git",
+        "Software development education"
+      ]
+    },
+    {
+      "company": "Code Fellows",
+      "title": "Software Development Training",
+      "years": "2023–2024",
+      "mainTech": [
+        "Full-stack web development"
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ]
+    }
+  ]
+}

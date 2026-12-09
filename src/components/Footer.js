@@ -1,75 +1,17 @@
-import React, { Component } from "react";
+import React from "react";
 
-class Footer extends Component {
-  render() {
-    if (this.props.sharedBasicInfo) {
-      var networks = this.props.sharedBasicInfo.social.map(function (network) {
-        return (
-          <span key={network.name} className="m-4">
-            <a href={network.url} target="_blank" rel="noopener noreferrer">
-              <i className={network.class}></i>
-            </a>
-          </span>
-        );
-      });
-    }
-
-    return (
-      <footer>
-        <div className="container">
-          <div className="row">
-            <div className="col social-links">{networks}</div>
-            <div className="col">
-              <div 
-                onClick={() =>
-                  this.props.applyPickedLanguage(
-                    window.$primaryLanguage,
-                    window.$secondaryLanguageIconId
-                  )
-                }
-                style={{ display: "inline" }}
-              >
-                <span
-                  className="iconify language-icon mr-5"
-                  // data-icon="twemoji-flag-for-flag-united-kingdom"
-                  data-inline="false"
-                  id={window.$primaryLanguageIconId}
-                ></span>
-              </div>
-              <div 
-                onClick={() =>
-                  this.props.applyPickedLanguage(
-                    window.$secondaryLanguage,
-                    window.$primaryLanguageIconId
-                  )
-                }
-                style={{ display: "inline" }}
-              >
-                <span
-                  className="iconify language-icon"
-                  // data-icon="twemoji-flag-for-flag-poland"
-                  data-inline="false"
-                  id={window.$secondaryLanguageIconId}
-                ></span>
-              </div>
-            </div>
-            <div className="col">
-              <div className="copyright py-4 text-center">
-                <div className="container">
-                  <small>
-                    Copyright &copy;{" "}
-                    {this.props.sharedBasicInfo
-                      ? this.props.sharedBasicInfo.name
-                      : "???"}
-                  </small>
-                </div>
-              </div>
-            </div>
-          </div>
+export default function Footer({ sharedBasicInfo }) {
+  const social = sharedBasicInfo?.social || [];
+  return (
+    <footer id="contact">
+      <div className="container text-center">
+        <h2 className="footer-heading">Have a project in mind?</h2>
+        <p>Explore my work and connect with me to discuss web or mobile projects.</p>
+        <div className="footer-links">
+          {social.map(item => <a key={item.name} href={item.url} target="_blank" rel="noopener noreferrer">{item.name === "github" ? "GitHub ↗" : "LinkedIn ↗"}</a>)}
         </div>
-      </footer>
-    );
-  }
+        <small>© {new Date().getFullYear()} {sharedBasicInfo?.name || "Jason Timm"}. Built with React.</small>
+      </div>
+    </footer>
+  );
 }
-
-export default Footer;

@@ -55,6 +55,7 @@ class Header extends Component {
               <Nav.Link eventKey="about">About</Nav.Link>
             </LinkContainer>
           </Nav.Item>
+          <Nav.Item><a className="nav-link" href="/#portfolio">Projects</a></Nav.Item>
           <Nav.Item>
             <Switch 
               checked={this.state.checked}
@@ -109,6 +110,7 @@ class Header extends Component {
               <div className="title-container">
                 <HeaderTitleTypeAnimation />
               </div>
+              <div className="hero-actions"><a href="/#portfolio" className="hero-primary">Explore my projects ↗</a><a href="https://github.com/jtimm-gicw" target="_blank" rel="noopener noreferrer" className="hero-secondary">GitHub profile ↗</a></div>
               
             </div>
           </div>
