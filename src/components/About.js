@@ -1,95 +1,33 @@
-import React, { Component } from "react";
-import { Icon } from "@iconify/react";
-import angularIcon from "@iconify/icons-logos/angular-icon";
-import reactIcon from "@iconify/icons-logos/react";
-import vueIcon from "@iconify/icons-logos/vue";
+import React from "react";
+import { Link } from "react-router-dom";
 
-class About extends Component {
-  render() {
-    if (this.props.sharedBasicInfo) {
-      var profilepic = "images/" + this.props.sharedBasicInfo.image;
-    }
-    if (this.props.resumeBasicInfo) {
-      var sectionName = this.props.resumeBasicInfo.section_name.about;
-      var hello = this.props.resumeBasicInfo.description_header;
-      var about = this.props.resumeBasicInfo.description;
-    }
-
-    return (
-      <section id="about">
-        <div className="col-md-12">
-          <h1 style={{ color: "black" }}>
-            <span>{sectionName}</span>
-          </h1>
-          <div className="row center mx-auto mb-5">
-            <div className="col-md-4 mb-5 center">
-              <div className="polaroid">
-                <span style={{ cursor: "auto" }}>
-                  <img
-                    height="250px"
-                    src={profilepic}
-                    alt="Avatar placeholder"
-                  />
-                  <Icon
-                    icon={angularIcon}
-                    style={{ fontSize: "400%", margin: "9% 5% 0 5%" }}
-                  />
-                  <Icon
-                    icon={reactIcon}
-                    style={{ fontSize: "400%", margin: "9% 5% 0 5%" }}
-                  />
-                  <Icon
-                    icon={vueIcon}
-                    style={{ fontSize: "400%", margin: "9% 5% 0 5%" }}
-                  />
-                </span>
-              </div>
-            </div>
-
-            <div className="col-md-8 center">
-              <div className="col-md-10">
-                <div className="card">
-                  <div className="card-header">
-                    <span
-                      className="iconify"
-                      data-icon="emojione:red-circle"
-                      data-inline="false"
-                    ></span>{" "}
-                    &nbsp;{" "}
-                    <span
-                      className="iconify"
-                      data-icon="twemoji:yellow-circle"
-                      data-inline="false"
-                    ></span>{" "}
-                    &nbsp;{" "}
-                    <span
-                      className="iconify"
-                      data-icon="twemoji:green-circle"
-                      data-inline="false"
-                    ></span>
-                  </div>
-                  <div
-                    className="card-body font-trebuchet text-justify ml-3 mr-3"
-                    style={{
-                      height: "auto",
-                      fontSize: "132%",
-                      lineHeight: "200%",
-                    }}
-                  >
-                    <br />
-                    <span className="wave">{hello} :) </span>
-                    <br />
-                    <br />
-                    {about}
-                  </div>
-                </div>
-              </div>
+export default function About({ sharedBasicInfo, resumeBasicInfo }) {
+  const paragraphs = (resumeBasicInfo?.description || "").split("\n\n").filter(Boolean);
+  return (
+    <section id="about" aria-labelledby="about-heading" style={{padding: "clamp(1.5rem, 5vw, 4rem) 1rem"}}>
+      <div className="portfolio-shell" style={{maxWidth: 1100, margin: "0 auto"}}>
+        <div className="section-intro">
+          <span className="eyebrow">DEVELOPER / INSTRUCTOR / LIFELONG LEARNER</span>
+          <h2 id="about-heading">{resumeBasicInfo?.section_name?.about || "About me"}</h2>
+        </div>
+        <div className="row align-items-start">
+          <div className="col-md-4 mb-4">
+            {sharedBasicInfo?.image && <img src={"images/" + sharedBasicInfo.image} alt="Jason Timm" style={{width: "100%", maxWidth: 320, borderRadius: 20, objectFit: "cover"}} />}
+            <h3 style={{marginTop: "1.25rem"}}>Jason Timm</h3>
+            <p>JavaScript Developer &amp; Software Development Instructor</p>
+            <div className="project-tech">
+              {["JavaScript", "React", "React Native", "Node.js", "Express", "PostgreSQL"].map(tech => <span key={tech}>{tech}</span>)}
             </div>
           </div>
+          <div className="col-md-8">
+            <h3 style={{fontSize: "clamp(1.5rem, 3vw, 2.2rem)", lineHeight: 1.3, marginBottom: "1.25rem"}}>{resumeBasicInfo?.description_header}</h3>
+            <div style={{fontSize: "1.125rem", lineHeight: 1.8, textAlign: "left"}}>
+              {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+            </div>
+            <Link className="project-link" to="/">Explore my projects <span aria-hidden="true">↗</span></Link>
+          </div>
         </div>
-      </section>
-    );
-  }
+      </div>
+    </section>
+  );
 }
-
-export default About;
