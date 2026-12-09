@@ -1,68 +1,70 @@
 {
-    "basic_info": {
-      "name": "Jason Timm",
-      "titles": [ "Software Developer" ],
-      "social": [
-        {
-          "name": "github",
-          "url": "https://github.com/jtimm-gicw",
-          "class": "fab fa-github"
-        },
-        {
-          "name": "Linkedin",
-          "url": "https://www.linkedin.com/in/jasonscottimm/",
-          "class": "fab fa-linkedin"
-        }
-      ],
-      "image": "JasonT.jpg" 
-    },
-    "skills": {
-      "icons": [
-        {
-          "name": "HTML 5",
-          "class": "devicon-html5-plain",
-          "level": "95"
-        },
-        {
-          "name": "CSS 3",
-          "class": "devicon-css3-plain",
-          "level": "95"
-        },
-        {
-          "name": "Angular",
-          "class": "devicon-angularjs-plain",
-          "level": "80"
-        },
-        {
-          "name": "TypeScript",
-          "class": "devicon-typescript-plain",
-          "level": "90"
-        },
-        {
-          "name": "JavaScript",
-          "class": "devicon-javascript-plain",
-          "level": "70"
-        },
-        {
-          "name": "Sass",
-          "class": "devicon-sass-original",
-          "level": "75"
-        },
-        {
-          "name": "Bootstrap",
-          "class": "devicon-bootstrap-plain",
-          "level": "85"
-        },
-        {
-          "name": "C#",
-          "class": "devicon-csharp-plain",
-          "level": "65"
-        },
-        {
-          "name": "MySql",
-          "class": "devicon-mysql-plain",
-          "level": "60"
-        }
-      ]
-    }
+  "basic_info": {
+    "name": "Jason Timm",
+    "titles": [
+      "Full-Stack Software Developer · React & React Native"
+    ],
+    "social": [
+      {
+        "name": "github",
+        "url": "https://github.com/jtimm-gicw",
+        "class": "fab fa-github"
+      },
+      {
+        "name": "Linkedin",
+        "url": "https://www.linkedin.com/in/jasonscottimm/",
+        "class": "fab fa-linkedin"
+      }
+    ],
+    "image": "JasonT.jpg"
+  },
+  "skills": {
+    "icons": [
+      {
+        "name": "HTML 5",
+        "class": "devicon-html5-plain",
+        "level": "95"
+      },
+      {
+        "name": "CSS 3",
+        "class": "devicon-css3-plain",
+        "level": "95"
+      },
+      {
+        "name": "JavaScript",
+        "class": "devicon-javascript-plain",
+        "level": "70"
+      },
+      {
+        "name": "Sass",
+        "class": "devicon-sass-original",
+        "level": "75"
+      },
+      {
+        "name": "Bootstrap",
+        "class": "devicon-bootstrap-plain",
+        "level": "85"
+      },
+      {
+        "name": "React",
+        "class": "devicon-react-original",
+        "level": "85"
+      },
+      {
+        "name": "Node.js",
+        "class": "devicon-nodejs-plain",
+        "level": "80"
+      },
+      {
+        "name": "PostgreSQL",
+        "class": "devicon-postgresql-plain",
+        "level": "75"
+      },
+      {
+        "name": "Git",
+        "class": "devicon-git-plain",
+        "level": "85"
+      }
+    ]
   }
+}
